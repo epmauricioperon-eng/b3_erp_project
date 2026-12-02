@@ -9448,3 +9448,373 @@ ConnectionResetError: [WinError 10054] Foi forçado o cancelamento de uma conex�
 2026-11-17 20:34:01,578 - src.models.transacao_model - INFO - Posição de CPTS11 na Data Com (16/11/2026): 883 cotas elegíveis.
 2026-11-17 20:34:01,628 - src.models.transacao_model - INFO - Posição de VGIA11 na Data Com (12/11/2026): 616 cotas elegíveis.
 2026-11-17 20:49:37,462 - __main__ - INFO - Iniciando o sistema B3 ERP...
+2026-11-21 20:00:25,534 - __main__ - INFO - Iniciando o sistema B3 ERP...
+2026-11-21 20:00:25,544 - src.utils.google_sheets - INFO - Google Sheets autenticado via arquivo local: C:\Users\mauri\Desktop\Learning\b3_erp_project\credenciais_google.json
+2026-11-21 20:00:30,087 - src.utils.google_sheets - INFO - Aba 'Transacoes' aberta com sucesso.
+2026-11-21 20:00:30,087 - src.utils.google_sheets - INFO - Google Sheets autenticado via arquivo local: C:\Users\mauri\Desktop\Learning\b3_erp_project\credenciais_google.json
+2026-11-21 20:00:32,857 - src.utils.google_sheets - INFO - Aba 'Dividendos' aberta com sucesso.
+2026-11-21 20:00:32,857 - src.views.b3_view - INFO - Renderizando a View principal (Streamlit).
+2026-11-21 20:00:33,385 - src.services.cotacao_service - INFO - Service: Buscando cotações online para 9 ativos...
+2026-11-21 20:00:40,865 - src.utils.google_sheets - INFO - Google Sheets autenticado via arquivo local: C:\Users\mauri\Desktop\Learning\b3_erp_project\credenciais_google.json
+2026-11-21 20:00:44,470 - src.utils.google_sheets - INFO - Aba 'Transacoes' aberta com sucesso.
+2026-11-21 20:00:44,471 - src.utils.google_sheets - INFO - Google Sheets autenticado via arquivo local: C:\Users\mauri\Desktop\Learning\b3_erp_project\credenciais_google.json
+2026-11-21 20:00:47,580 - src.utils.google_sheets - INFO - Aba 'Dividendos' aberta com sucesso.
+2026-11-21 20:00:48,778 - src.utils.google_sheets - INFO - Google Sheets autenticado via arquivo local: C:\Users\mauri\Desktop\Learning\b3_erp_project\credenciais_google.json
+2026-11-21 20:00:52,165 - src.utils.google_sheets - INFO - Aba 'Transacoes' aberta com sucesso.
+2026-11-21 20:00:52,166 - src.utils.google_sheets - INFO - Google Sheets autenticado via arquivo local: C:\Users\mauri\Desktop\Learning\b3_erp_project\credenciais_google.json
+2026-11-21 20:00:55,990 - src.utils.google_sheets - INFO - Aba 'Dividendos' aberta com sucesso.
+2026-11-21 20:00:55,992 - src.controllers.proventos_controller - INFO - Iniciando varredura de proventos pendentes de confirmação...
+2026-11-21 20:00:57,068 - src.services.scrapper_service - INFO - Proventos de CPTS11 extraídos com sucesso da rota: https://statusinvest.com.br/fundos-imobiliarios/cpts11
+2026-11-21 20:00:58,297 - src.services.scrapper_service - INFO - Proventos de HGBS11 extraídos com sucesso da rota: https://statusinvest.com.br/fundos-imobiliarios/hgbs11
+2026-11-21 20:00:59,543 - src.services.scrapper_service - INFO - Proventos de HGLG11 extraídos com sucesso da rota: https://statusinvest.com.br/fundos-imobiliarios/hglg11
+2026-11-21 20:01:00,782 - src.services.scrapper_service - ERROR - DETALHE DO ERRO [IVVB11]: No tables found | URL: https://statusinvest.com.br/fundos-imobiliarios/ivvb11
+2026-11-21 20:01:02,051 - src.services.scrapper_service - ERROR - DETALHE DO ERRO [IVVB11]: No tables found | URL: https://statusinvest.com.br/fiagros/ivvb11
+2026-11-21 20:01:03,386 - src.services.scrapper_service - WARNING - Nenhuma tabela de proventos encontrada para IVVB11.
+2026-11-21 20:01:04,600 - src.services.scrapper_service - INFO - Proventos de KNCR11 extraídos com sucesso da rota: https://statusinvest.com.br/fundos-imobiliarios/kncr11
+2026-11-21 20:01:05,753 - src.services.scrapper_service - INFO - Proventos de MXRF11 extraídos com sucesso da rota: https://statusinvest.com.br/fundos-imobiliarios/mxrf11
+2026-11-21 20:01:07,059 - src.services.scrapper_service - ERROR - DETALHE DO ERRO [RURA11]: No tables found | URL: https://statusinvest.com.br/fundos-imobiliarios/rura11
+2026-11-21 20:01:08,130 - src.services.scrapper_service - INFO - Proventos de RURA11 extraídos com sucesso da rota: https://statusinvest.com.br/fiagros/rura11
+2026-11-21 20:01:09,295 - src.services.scrapper_service - INFO - Proventos de TRXF11 extraídos com sucesso da rota: https://statusinvest.com.br/fundos-imobiliarios/trxf11
+2026-11-21 20:01:10,587 - src.services.scrapper_service - ERROR - DETALHE DO ERRO [VGIA11]: No tables found | URL: https://statusinvest.com.br/fundos-imobiliarios/vgia11
+2026-11-21 20:01:11,678 - src.services.scrapper_service - INFO - Proventos de VGIA11 extraídos com sucesso da rota: https://statusinvest.com.br/fiagros/vgia11
+2026-11-21 20:01:11,702 - src.models.transacao_model - INFO - Posição de VGIA11 na Data Com (12/11/2026): 616 cotas elegíveis.
+2026-11-21 20:01:11,703 - src.controllers.proventos_controller - INFO - Pendente encontrado: VGIA11 - R$ 73.92
+2026-11-21 20:01:11,832 - src.controllers.proventos_controller - INFO - Iniciando motor de cálculo de proventos a receber...
+2026-11-21 20:01:12,026 - src.models.transacao_model - INFO - Posição de CPTS11 na Data Com (16/11/2026): 883 cotas elegíveis.
+2026-11-21 20:01:15,650 - __main__ - INFO - Iniciando o sistema B3 ERP...
+2026-11-21 20:01:15,653 - src.utils.google_sheets - INFO - Google Sheets autenticado via arquivo local: C:\Users\mauri\Desktop\Learning\b3_erp_project\credenciais_google.json
+2026-11-21 20:01:19,470 - src.utils.google_sheets - INFO - Aba 'Transacoes' aberta com sucesso.
+2026-11-21 20:01:19,471 - src.utils.google_sheets - INFO - Google Sheets autenticado via arquivo local: C:\Users\mauri\Desktop\Learning\b3_erp_project\credenciais_google.json
+2026-11-21 20:01:23,043 - src.utils.google_sheets - INFO - Aba 'Dividendos' aberta com sucesso.
+2026-11-21 20:01:23,045 - src.views.b3_view - INFO - Renderizando a View principal (Streamlit).
+2026-11-21 20:01:23,111 - src.services.cotacao_service - INFO - Service: Buscando cotações online para 9 ativos...
+2026-11-21 20:01:25,064 - src.utils.google_sheets - INFO - Google Sheets autenticado via arquivo local: C:\Users\mauri\Desktop\Learning\b3_erp_project\credenciais_google.json
+2026-11-21 20:01:29,142 - src.utils.google_sheets - INFO - Aba 'Transacoes' aberta com sucesso.
+2026-11-21 20:01:29,143 - src.utils.google_sheets - INFO - Google Sheets autenticado via arquivo local: C:\Users\mauri\Desktop\Learning\b3_erp_project\credenciais_google.json
+2026-11-21 20:01:32,757 - src.utils.google_sheets - INFO - Aba 'Dividendos' aberta com sucesso.
+2026-11-21 20:01:33,031 - src.utils.google_sheets - INFO - Google Sheets autenticado via arquivo local: C:\Users\mauri\Desktop\Learning\b3_erp_project\credenciais_google.json
+2026-11-21 20:01:36,606 - src.utils.google_sheets - INFO - Aba 'Transacoes' aberta com sucesso.
+2026-11-21 20:01:36,607 - src.utils.google_sheets - INFO - Google Sheets autenticado via arquivo local: C:\Users\mauri\Desktop\Learning\b3_erp_project\credenciais_google.json
+2026-11-21 20:01:40,434 - src.utils.google_sheets - INFO - Aba 'Dividendos' aberta com sucesso.
+2026-11-21 20:01:40,437 - src.controllers.proventos_controller - INFO - Iniciando varredura de proventos pendentes de confirmação...
+2026-11-21 20:01:40,703 - src.models.transacao_model - INFO - Posição de VGIA11 na Data Com (12/11/2026): 616 cotas elegíveis.
+2026-11-21 20:01:40,704 - src.controllers.proventos_controller - INFO - Pendente encontrado: VGIA11 - R$ 73.92
+2026-11-21 20:01:40,911 - src.controllers.proventos_controller - INFO - Iniciando motor de cálculo de proventos a receber...
+2026-11-21 20:01:40,966 - src.models.transacao_model - INFO - Posição de CPTS11 na Data Com (16/11/2026): 883 cotas elegíveis.
+2026-11-21 20:01:43,566 - __main__ - INFO - Iniciando o sistema B3 ERP...
+2026-11-21 20:01:43,568 - src.utils.google_sheets - INFO - Google Sheets autenticado via arquivo local: C:\Users\mauri\Desktop\Learning\b3_erp_project\credenciais_google.json
+2026-11-21 20:01:48,541 - src.utils.google_sheets - INFO - Aba 'Transacoes' aberta com sucesso.
+2026-11-21 20:01:48,541 - src.utils.google_sheets - INFO - Google Sheets autenticado via arquivo local: C:\Users\mauri\Desktop\Learning\b3_erp_project\credenciais_google.json
+2026-11-21 20:01:52,160 - src.utils.google_sheets - INFO - Aba 'Dividendos' aberta com sucesso.
+2026-11-21 20:01:52,160 - src.views.b3_view - INFO - Renderizando a View principal (Streamlit).
+2026-11-21 20:01:52,220 - src.services.cotacao_service - INFO - Service: Buscando cotações online para 9 ativos...
+2026-11-21 20:01:54,023 - src.utils.google_sheets - INFO - Google Sheets autenticado via arquivo local: C:\Users\mauri\Desktop\Learning\b3_erp_project\credenciais_google.json
+2026-11-21 20:01:57,640 - src.utils.google_sheets - INFO - Aba 'Transacoes' aberta com sucesso.
+2026-11-21 20:01:57,640 - src.utils.google_sheets - INFO - Google Sheets autenticado via arquivo local: C:\Users\mauri\Desktop\Learning\b3_erp_project\credenciais_google.json
+2026-11-21 20:02:01,401 - src.utils.google_sheets - INFO - Aba 'Dividendos' aberta com sucesso.
+2026-11-21 20:02:01,786 - src.utils.google_sheets - INFO - Google Sheets autenticado via arquivo local: C:\Users\mauri\Desktop\Learning\b3_erp_project\credenciais_google.json
+2026-11-21 20:02:05,457 - src.utils.google_sheets - INFO - Aba 'Transacoes' aberta com sucesso.
+2026-11-21 20:02:05,458 - src.utils.google_sheets - INFO - Google Sheets autenticado via arquivo local: C:\Users\mauri\Desktop\Learning\b3_erp_project\credenciais_google.json
+2026-11-21 20:02:08,948 - src.utils.google_sheets - INFO - Aba 'Dividendos' aberta com sucesso.
+2026-11-21 20:02:08,951 - src.controllers.proventos_controller - INFO - Iniciando varredura de proventos pendentes de confirmação...
+2026-11-21 20:02:09,193 - src.models.transacao_model - INFO - Posição de VGIA11 na Data Com (12/11/2026): 616 cotas elegíveis.
+2026-11-21 20:02:09,193 - src.controllers.proventos_controller - INFO - Pendente encontrado: VGIA11 - R$ 73.92
+2026-11-21 20:02:09,257 - src.controllers.proventos_controller - INFO - Confirmando recebimento de VGIA11 - R$ 73.92
+2026-11-21 20:02:09,823 - __main__ - INFO - Iniciando o sistema B3 ERP...
+2026-11-21 20:02:09,827 - src.utils.google_sheets - INFO - Google Sheets autenticado via arquivo local: C:\Users\mauri\Desktop\Learning\b3_erp_project\credenciais_google.json
+2026-11-21 20:02:13,374 - src.utils.google_sheets - INFO - Aba 'Transacoes' aberta com sucesso.
+2026-11-21 20:02:13,375 - src.utils.google_sheets - INFO - Google Sheets autenticado via arquivo local: C:\Users\mauri\Desktop\Learning\b3_erp_project\credenciais_google.json
+2026-11-21 20:02:17,090 - src.utils.google_sheets - INFO - Aba 'Dividendos' aberta com sucesso.
+2026-11-21 20:02:17,090 - src.views.b3_view - INFO - Renderizando a View principal (Streamlit).
+2026-11-21 20:02:17,459 - src.services.cotacao_service - INFO - Service: Buscando cotações online para 9 ativos...
+2026-11-21 20:02:19,604 - src.utils.google_sheets - INFO - Google Sheets autenticado via arquivo local: C:\Users\mauri\Desktop\Learning\b3_erp_project\credenciais_google.json
+2026-11-21 20:02:23,330 - src.utils.google_sheets - INFO - Aba 'Transacoes' aberta com sucesso.
+2026-11-21 20:02:23,332 - src.utils.google_sheets - INFO - Google Sheets autenticado via arquivo local: C:\Users\mauri\Desktop\Learning\b3_erp_project\credenciais_google.json
+2026-11-21 20:02:27,085 - src.utils.google_sheets - INFO - Aba 'Dividendos' aberta com sucesso.
+2026-11-21 20:02:27,557 - src.utils.google_sheets - INFO - Google Sheets autenticado via arquivo local: C:\Users\mauri\Desktop\Learning\b3_erp_project\credenciais_google.json
+2026-11-21 20:02:31,320 - src.utils.google_sheets - INFO - Aba 'Transacoes' aberta com sucesso.
+2026-11-21 20:02:31,321 - src.utils.google_sheets - INFO - Google Sheets autenticado via arquivo local: C:\Users\mauri\Desktop\Learning\b3_erp_project\credenciais_google.json
+2026-11-21 20:02:34,967 - src.utils.google_sheets - INFO - Aba 'Dividendos' aberta com sucesso.
+2026-11-21 20:02:34,968 - src.controllers.proventos_controller - INFO - Iniciando varredura de proventos pendentes de confirmação...
+2026-11-21 20:02:35,949 - src.services.scrapper_service - INFO - Proventos de CPTS11 extraídos com sucesso da rota: https://statusinvest.com.br/fundos-imobiliarios/cpts11
+2026-11-21 20:02:37,453 - src.services.scrapper_service - INFO - Proventos de HGBS11 extraídos com sucesso da rota: https://statusinvest.com.br/fundos-imobiliarios/hgbs11
+2026-11-21 20:02:38,614 - src.services.scrapper_service - INFO - Proventos de HGLG11 extraídos com sucesso da rota: https://statusinvest.com.br/fundos-imobiliarios/hglg11
+2026-11-21 20:02:39,784 - src.services.scrapper_service - ERROR - DETALHE DO ERRO [IVVB11]: No tables found | URL: https://statusinvest.com.br/fundos-imobiliarios/ivvb11
+2026-11-21 20:02:40,991 - src.services.scrapper_service - ERROR - DETALHE DO ERRO [IVVB11]: No tables found | URL: https://statusinvest.com.br/fiagros/ivvb11
+2026-11-21 20:02:42,163 - src.services.scrapper_service - WARNING - Nenhuma tabela de proventos encontrada para IVVB11.
+2026-11-21 20:02:43,220 - src.services.scrapper_service - INFO - Proventos de KNCR11 extraídos com sucesso da rota: https://statusinvest.com.br/fundos-imobiliarios/kncr11
+2026-11-21 20:02:45,063 - src.services.scrapper_service - INFO - Proventos de MXRF11 extraídos com sucesso da rota: https://statusinvest.com.br/fundos-imobiliarios/mxrf11
+2026-11-21 20:02:46,357 - src.services.scrapper_service - ERROR - DETALHE DO ERRO [RURA11]: No tables found | URL: https://statusinvest.com.br/fundos-imobiliarios/rura11
+2026-11-21 20:02:47,444 - src.services.scrapper_service - INFO - Proventos de RURA11 extraídos com sucesso da rota: https://statusinvest.com.br/fiagros/rura11
+2026-11-21 20:02:48,588 - src.services.scrapper_service - INFO - Proventos de TRXF11 extraídos com sucesso da rota: https://statusinvest.com.br/fundos-imobiliarios/trxf11
+2026-11-21 20:02:49,666 - src.services.scrapper_service - ERROR - DETALHE DO ERRO [VGIA11]: No tables found | URL: https://statusinvest.com.br/fundos-imobiliarios/vgia11
+2026-11-21 20:02:50,839 - src.services.scrapper_service - INFO - Proventos de VGIA11 extraídos com sucesso da rota: https://statusinvest.com.br/fiagros/vgia11
+2026-11-21 20:02:50,889 - src.controllers.proventos_controller - INFO - Iniciando motor de cálculo de proventos a receber...
+2026-11-21 20:02:50,930 - src.models.transacao_model - INFO - Posição de CPTS11 na Data Com (16/11/2026): 883 cotas elegíveis.
+2026-11-24 19:24:42,386 - __main__ - INFO - Iniciando o sistema B3 ERP...
+2026-11-24 19:24:42,390 - src.utils.google_sheets - INFO - Google Sheets autenticado via arquivo local: C:\Users\mauri\Desktop\Learning\b3_erp_project\credenciais_google.json
+2026-11-24 19:24:46,395 - src.utils.google_sheets - INFO - Aba 'Transacoes' aberta com sucesso.
+2026-11-24 19:24:46,395 - src.utils.google_sheets - INFO - Google Sheets autenticado via arquivo local: C:\Users\mauri\Desktop\Learning\b3_erp_project\credenciais_google.json
+2026-11-24 19:24:49,629 - src.utils.google_sheets - INFO - Aba 'Dividendos' aberta com sucesso.
+2026-11-24 19:24:49,630 - src.views.b3_view - INFO - Renderizando a View principal (Streamlit).
+2026-11-24 19:24:50,592 - src.services.cotacao_service - INFO - Service: Buscando cotações online para 9 ativos...
+2026-11-24 19:24:57,776 - src.utils.google_sheets - INFO - Google Sheets autenticado via arquivo local: C:\Users\mauri\Desktop\Learning\b3_erp_project\credenciais_google.json
+2026-11-24 19:25:01,064 - src.utils.google_sheets - INFO - Aba 'Transacoes' aberta com sucesso.
+2026-11-24 19:25:01,065 - src.utils.google_sheets - INFO - Google Sheets autenticado via arquivo local: C:\Users\mauri\Desktop\Learning\b3_erp_project\credenciais_google.json
+2026-11-24 19:25:04,478 - src.utils.google_sheets - INFO - Aba 'Dividendos' aberta com sucesso.
+2026-11-24 19:25:06,241 - src.utils.google_sheets - INFO - Google Sheets autenticado via arquivo local: C:\Users\mauri\Desktop\Learning\b3_erp_project\credenciais_google.json
+2026-11-24 19:25:09,782 - src.utils.google_sheets - INFO - Aba 'Transacoes' aberta com sucesso.
+2026-11-24 19:25:09,783 - src.utils.google_sheets - INFO - Google Sheets autenticado via arquivo local: C:\Users\mauri\Desktop\Learning\b3_erp_project\credenciais_google.json
+2026-11-24 19:25:13,393 - src.utils.google_sheets - INFO - Aba 'Dividendos' aberta com sucesso.
+2026-11-24 19:25:13,394 - src.controllers.proventos_controller - INFO - Iniciando varredura de proventos pendentes de confirmação...
+2026-11-24 19:25:14,352 - src.services.scrapper_service - INFO - Proventos de CPTS11 extraídos com sucesso da rota: https://statusinvest.com.br/fundos-imobiliarios/cpts11
+2026-11-24 19:25:14,381 - src.models.transacao_model - INFO - Posição de CPTS11 na Data Com (16/11/2026): 883 cotas elegíveis.
+2026-11-24 19:25:14,382 - src.controllers.proventos_controller - INFO - Pendente encontrado: CPTS11 - R$ 79.47
+2026-11-24 19:25:15,313 - src.services.scrapper_service - INFO - Proventos de HGBS11 extraídos com sucesso da rota: https://statusinvest.com.br/fundos-imobiliarios/hgbs11
+2026-11-24 19:25:15,939 - src.services.scrapper_service - INFO - Proventos de HGLG11 extraídos com sucesso da rota: https://statusinvest.com.br/fundos-imobiliarios/hglg11
+2026-11-24 19:25:16,498 - src.services.scrapper_service - ERROR - DETALHE DO ERRO [IVVB11]: No tables found | URL: https://statusinvest.com.br/fundos-imobiliarios/ivvb11
+2026-11-24 19:25:17,060 - src.services.scrapper_service - ERROR - DETALHE DO ERRO [IVVB11]: No tables found | URL: https://statusinvest.com.br/fiagros/ivvb11
+2026-11-24 19:25:17,783 - src.services.scrapper_service - WARNING - Nenhuma tabela de proventos encontrada para IVVB11.
+2026-11-24 19:25:18,389 - src.services.scrapper_service - INFO - Proventos de KNCR11 extraídos com sucesso da rota: https://statusinvest.com.br/fundos-imobiliarios/kncr11
+2026-11-24 19:25:19,038 - src.services.scrapper_service - INFO - Proventos de MXRF11 extraídos com sucesso da rota: https://statusinvest.com.br/fundos-imobiliarios/mxrf11
+2026-11-24 19:25:19,525 - src.services.scrapper_service - ERROR - DETALHE DO ERRO [RURA11]: No tables found | URL: https://statusinvest.com.br/fundos-imobiliarios/rura11
+2026-11-24 19:25:20,019 - src.services.scrapper_service - INFO - Proventos de RURA11 extraídos com sucesso da rota: https://statusinvest.com.br/fiagros/rura11
+2026-11-24 19:25:20,461 - src.services.scrapper_service - INFO - Proventos de TRXF11 extraídos com sucesso da rota: https://statusinvest.com.br/fundos-imobiliarios/trxf11
+2026-11-24 19:25:20,882 - src.services.scrapper_service - ERROR - DETALHE DO ERRO [VGIA11]: No tables found | URL: https://statusinvest.com.br/fundos-imobiliarios/vgia11
+2026-11-24 19:25:21,297 - src.services.scrapper_service - INFO - Proventos de VGIA11 extraídos com sucesso da rota: https://statusinvest.com.br/fiagros/vgia11
+2026-11-24 19:25:21,317 - src.controllers.proventos_controller - INFO - Iniciando motor de cálculo de proventos a receber...
+2026-11-24 19:25:25,196 - __main__ - INFO - Iniciando o sistema B3 ERP...
+2026-11-24 19:25:25,200 - src.utils.google_sheets - INFO - Google Sheets autenticado via arquivo local: C:\Users\mauri\Desktop\Learning\b3_erp_project\credenciais_google.json
+2026-11-24 19:25:28,669 - src.utils.google_sheets - INFO - Aba 'Transacoes' aberta com sucesso.
+2026-11-24 19:25:28,669 - src.utils.google_sheets - INFO - Google Sheets autenticado via arquivo local: C:\Users\mauri\Desktop\Learning\b3_erp_project\credenciais_google.json
+2026-11-24 19:25:31,767 - src.utils.google_sheets - INFO - Aba 'Dividendos' aberta com sucesso.
+2026-11-24 19:25:31,768 - src.views.b3_view - INFO - Renderizando a View principal (Streamlit).
+2026-11-24 19:25:31,795 - src.services.cotacao_service - INFO - Service: Buscando cotações online para 9 ativos...
+2026-11-24 19:25:34,023 - src.utils.google_sheets - INFO - Google Sheets autenticado via arquivo local: C:\Users\mauri\Desktop\Learning\b3_erp_project\credenciais_google.json
+2026-11-24 19:25:36,897 - src.utils.google_sheets - INFO - Aba 'Transacoes' aberta com sucesso.
+2026-11-24 19:25:36,898 - src.utils.google_sheets - INFO - Google Sheets autenticado via arquivo local: C:\Users\mauri\Desktop\Learning\b3_erp_project\credenciais_google.json
+2026-11-24 19:25:40,175 - src.utils.google_sheets - INFO - Aba 'Dividendos' aberta com sucesso.
+2026-11-24 19:25:40,447 - src.utils.google_sheets - INFO - Google Sheets autenticado via arquivo local: C:\Users\mauri\Desktop\Learning\b3_erp_project\credenciais_google.json
+2026-11-24 19:25:44,034 - src.utils.google_sheets - INFO - Aba 'Transacoes' aberta com sucesso.
+2026-11-24 19:25:44,034 - src.utils.google_sheets - INFO - Google Sheets autenticado via arquivo local: C:\Users\mauri\Desktop\Learning\b3_erp_project\credenciais_google.json
+2026-11-24 19:25:47,780 - src.utils.google_sheets - INFO - Aba 'Dividendos' aberta com sucesso.
+2026-11-24 19:25:47,781 - src.controllers.proventos_controller - INFO - Iniciando varredura de proventos pendentes de confirmação...
+2026-11-24 19:25:47,829 - src.models.transacao_model - INFO - Posição de CPTS11 na Data Com (16/11/2026): 883 cotas elegíveis.
+2026-11-24 19:25:47,830 - src.controllers.proventos_controller - INFO - Pendente encontrado: CPTS11 - R$ 79.47
+2026-11-24 19:25:48,073 - src.controllers.proventos_controller - INFO - Iniciando motor de cálculo de proventos a receber...
+2026-11-24 19:25:49,433 - __main__ - INFO - Iniciando o sistema B3 ERP...
+2026-11-24 19:25:49,435 - src.utils.google_sheets - INFO - Google Sheets autenticado via arquivo local: C:\Users\mauri\Desktop\Learning\b3_erp_project\credenciais_google.json
+2026-11-24 19:25:52,791 - src.utils.google_sheets - INFO - Aba 'Transacoes' aberta com sucesso.
+2026-11-24 19:25:52,792 - src.utils.google_sheets - INFO - Google Sheets autenticado via arquivo local: C:\Users\mauri\Desktop\Learning\b3_erp_project\credenciais_google.json
+2026-11-24 19:25:56,736 - src.utils.google_sheets - INFO - Aba 'Dividendos' aberta com sucesso.
+2026-11-24 19:25:56,737 - src.views.b3_view - INFO - Renderizando a View principal (Streamlit).
+2026-11-24 19:25:56,795 - src.services.cotacao_service - INFO - Service: Buscando cotações online para 9 ativos...
+2026-11-24 19:25:59,484 - src.utils.google_sheets - INFO - Google Sheets autenticado via arquivo local: C:\Users\mauri\Desktop\Learning\b3_erp_project\credenciais_google.json
+2026-11-24 19:26:03,212 - src.utils.google_sheets - INFO - Aba 'Transacoes' aberta com sucesso.
+2026-11-24 19:26:03,212 - src.utils.google_sheets - INFO - Google Sheets autenticado via arquivo local: C:\Users\mauri\Desktop\Learning\b3_erp_project\credenciais_google.json
+2026-11-24 19:26:06,775 - src.utils.google_sheets - INFO - Aba 'Dividendos' aberta com sucesso.
+2026-11-24 19:26:07,091 - src.utils.google_sheets - INFO - Google Sheets autenticado via arquivo local: C:\Users\mauri\Desktop\Learning\b3_erp_project\credenciais_google.json
+2026-11-24 19:26:10,483 - src.utils.google_sheets - INFO - Aba 'Transacoes' aberta com sucesso.
+2026-11-24 19:26:10,483 - src.utils.google_sheets - INFO - Google Sheets autenticado via arquivo local: C:\Users\mauri\Desktop\Learning\b3_erp_project\credenciais_google.json
+2026-11-24 19:26:13,648 - src.utils.google_sheets - INFO - Aba 'Dividendos' aberta com sucesso.
+2026-11-24 19:26:13,651 - src.controllers.proventos_controller - INFO - Iniciando varredura de proventos pendentes de confirmação...
+2026-11-24 19:26:13,688 - src.models.transacao_model - INFO - Posição de CPTS11 na Data Com (16/11/2026): 883 cotas elegíveis.
+2026-11-24 19:26:13,688 - src.controllers.proventos_controller - INFO - Pendente encontrado: CPTS11 - R$ 79.47
+2026-11-24 19:26:13,884 - src.controllers.proventos_controller - INFO - Confirmando recebimento de CPTS11 - R$ 79.47
+2026-11-24 19:26:14,468 - __main__ - INFO - Iniciando o sistema B3 ERP...
+2026-11-24 19:26:14,470 - src.utils.google_sheets - INFO - Google Sheets autenticado via arquivo local: C:\Users\mauri\Desktop\Learning\b3_erp_project\credenciais_google.json
+2026-11-24 19:26:18,000 - src.utils.google_sheets - INFO - Aba 'Transacoes' aberta com sucesso.
+2026-11-24 19:26:18,001 - src.utils.google_sheets - INFO - Google Sheets autenticado via arquivo local: C:\Users\mauri\Desktop\Learning\b3_erp_project\credenciais_google.json
+2026-11-24 19:26:21,354 - src.utils.google_sheets - INFO - Aba 'Dividendos' aberta com sucesso.
+2026-11-24 19:26:21,356 - src.views.b3_view - INFO - Renderizando a View principal (Streamlit).
+2026-11-24 19:26:21,680 - src.services.cotacao_service - INFO - Service: Buscando cotações online para 9 ativos...
+2026-11-24 19:26:24,403 - src.utils.google_sheets - INFO - Google Sheets autenticado via arquivo local: C:\Users\mauri\Desktop\Learning\b3_erp_project\credenciais_google.json
+2026-11-24 19:26:27,579 - src.utils.google_sheets - INFO - Aba 'Transacoes' aberta com sucesso.
+2026-11-24 19:26:27,580 - src.utils.google_sheets - INFO - Google Sheets autenticado via arquivo local: C:\Users\mauri\Desktop\Learning\b3_erp_project\credenciais_google.json
+2026-11-24 19:26:30,721 - src.utils.google_sheets - INFO - Aba 'Dividendos' aberta com sucesso.
+2026-11-24 19:26:30,937 - src.utils.google_sheets - INFO - Google Sheets autenticado via arquivo local: C:\Users\mauri\Desktop\Learning\b3_erp_project\credenciais_google.json
+2026-11-24 19:26:34,444 - src.utils.google_sheets - INFO - Aba 'Transacoes' aberta com sucesso.
+2026-11-24 19:26:34,445 - src.utils.google_sheets - INFO - Google Sheets autenticado via arquivo local: C:\Users\mauri\Desktop\Learning\b3_erp_project\credenciais_google.json
+2026-11-24 19:26:37,916 - src.utils.google_sheets - INFO - Aba 'Dividendos' aberta com sucesso.
+2026-11-24 19:26:37,918 - src.controllers.proventos_controller - INFO - Iniciando varredura de proventos pendentes de confirmação...
+2026-11-24 19:26:38,849 - src.services.scrapper_service - INFO - Proventos de CPTS11 extraídos com sucesso da rota: https://statusinvest.com.br/fundos-imobiliarios/cpts11
+2026-11-24 19:26:39,765 - src.services.scrapper_service - INFO - Proventos de HGBS11 extraídos com sucesso da rota: https://statusinvest.com.br/fundos-imobiliarios/hgbs11
+2026-11-24 19:26:40,752 - src.services.scrapper_service - INFO - Proventos de HGLG11 extraídos com sucesso da rota: https://statusinvest.com.br/fundos-imobiliarios/hglg11
+2026-11-24 19:26:41,727 - src.services.scrapper_service - ERROR - DETALHE DO ERRO [IVVB11]: No tables found | URL: https://statusinvest.com.br/fundos-imobiliarios/ivvb11
+2026-11-24 19:26:42,603 - src.services.scrapper_service - ERROR - DETALHE DO ERRO [IVVB11]: No tables found | URL: https://statusinvest.com.br/fiagros/ivvb11
+2026-11-24 19:26:43,640 - src.services.scrapper_service - WARNING - Nenhuma tabela de proventos encontrada para IVVB11.
+2026-11-24 19:26:44,524 - src.services.scrapper_service - INFO - Proventos de KNCR11 extraídos com sucesso da rota: https://statusinvest.com.br/fundos-imobiliarios/kncr11
+2026-11-24 19:26:45,437 - src.services.scrapper_service - INFO - Proventos de MXRF11 extraídos com sucesso da rota: https://statusinvest.com.br/fundos-imobiliarios/mxrf11
+2026-11-24 19:26:46,434 - src.services.scrapper_service - ERROR - DETALHE DO ERRO [RURA11]: No tables found | URL: https://statusinvest.com.br/fundos-imobiliarios/rura11
+2026-11-24 19:26:47,227 - src.services.scrapper_service - INFO - Proventos de RURA11 extraídos com sucesso da rota: https://statusinvest.com.br/fiagros/rura11
+2026-11-24 19:26:48,197 - src.services.scrapper_service - INFO - Proventos de TRXF11 extraídos com sucesso da rota: https://statusinvest.com.br/fundos-imobiliarios/trxf11
+2026-11-24 19:26:49,176 - src.services.scrapper_service - ERROR - DETALHE DO ERRO [VGIA11]: No tables found | URL: https://statusinvest.com.br/fundos-imobiliarios/vgia11
+2026-11-24 19:26:50,062 - src.services.scrapper_service - INFO - Proventos de VGIA11 extraídos com sucesso da rota: https://statusinvest.com.br/fiagros/vgia11
+2026-11-24 19:26:50,094 - src.controllers.proventos_controller - INFO - Iniciando motor de cálculo de proventos a receber...
+2026-11-24 19:27:04,425 - __main__ - INFO - Iniciando o sistema B3 ERP...
+2026-11-30 17:23:38,495 - __main__ - INFO - Iniciando o sistema B3 ERP...
+2026-11-30 17:23:38,499 - src.utils.google_sheets - INFO - Google Sheets autenticado via arquivo local: C:\Users\mauri\Desktop\Learning\b3_erp_project\credenciais_google.json
+2026-11-30 17:23:42,758 - src.utils.google_sheets - INFO - Aba 'Transacoes' aberta com sucesso.
+2026-11-30 17:23:42,759 - src.utils.google_sheets - INFO - Google Sheets autenticado via arquivo local: C:\Users\mauri\Desktop\Learning\b3_erp_project\credenciais_google.json
+2026-11-30 17:23:46,037 - src.utils.google_sheets - INFO - Aba 'Dividendos' aberta com sucesso.
+2026-11-30 17:23:46,038 - src.views.b3_view - INFO - Renderizando a View principal (Streamlit).
+2026-11-30 17:23:46,690 - src.services.cotacao_service - INFO - Service: Buscando cotações online para 9 ativos...
+2026-11-30 17:23:56,123 - src.utils.google_sheets - INFO - Google Sheets autenticado via arquivo local: C:\Users\mauri\Desktop\Learning\b3_erp_project\credenciais_google.json
+2026-11-30 17:23:58,672 - src.utils.google_sheets - INFO - Aba 'Transacoes' aberta com sucesso.
+2026-11-30 17:23:58,672 - src.utils.google_sheets - INFO - Google Sheets autenticado via arquivo local: C:\Users\mauri\Desktop\Learning\b3_erp_project\credenciais_google.json
+2026-11-30 17:24:01,186 - src.utils.google_sheets - INFO - Aba 'Dividendos' aberta com sucesso.
+2026-11-30 17:24:02,365 - src.utils.google_sheets - INFO - Google Sheets autenticado via arquivo local: C:\Users\mauri\Desktop\Learning\b3_erp_project\credenciais_google.json
+2026-11-30 17:24:05,007 - src.utils.google_sheets - INFO - Aba 'Transacoes' aberta com sucesso.
+2026-11-30 17:24:05,008 - src.utils.google_sheets - INFO - Google Sheets autenticado via arquivo local: C:\Users\mauri\Desktop\Learning\b3_erp_project\credenciais_google.json
+2026-11-30 17:24:07,969 - src.utils.google_sheets - INFO - Aba 'Dividendos' aberta com sucesso.
+2026-11-30 17:24:07,971 - src.controllers.proventos_controller - INFO - Iniciando varredura de proventos pendentes de confirmação...
+2026-11-30 17:24:09,057 - src.services.scrapper_service - INFO - Proventos de CPTS11 extraídos com sucesso da rota: https://statusinvest.com.br/fundos-imobiliarios/cpts11
+2026-11-30 17:24:10,039 - src.services.scrapper_service - INFO - Proventos de HGBS11 extraídos com sucesso da rota: https://statusinvest.com.br/fundos-imobiliarios/hgbs11
+2026-11-30 17:24:10,916 - src.services.scrapper_service - INFO - Proventos de HGLG11 extraídos com sucesso da rota: https://statusinvest.com.br/fundos-imobiliarios/hglg11
+2026-11-30 17:24:11,904 - src.services.scrapper_service - ERROR - DETALHE DO ERRO [IVVB11]: No tables found | URL: https://statusinvest.com.br/fundos-imobiliarios/ivvb11
+2026-11-30 17:24:12,863 - src.services.scrapper_service - ERROR - DETALHE DO ERRO [IVVB11]: No tables found | URL: https://statusinvest.com.br/fiagros/ivvb11
+2026-11-30 17:24:13,649 - src.services.scrapper_service - WARNING - Nenhuma tabela de proventos encontrada para IVVB11.
+2026-11-30 17:24:14,759 - src.services.scrapper_service - INFO - Proventos de KNCR11 extraídos com sucesso da rota: https://statusinvest.com.br/fundos-imobiliarios/kncr11
+2026-11-30 17:24:16,347 - src.services.scrapper_service - INFO - Proventos de MXRF11 extraídos com sucesso da rota: https://statusinvest.com.br/fundos-imobiliarios/mxrf11
+2026-11-30 17:24:17,330 - src.services.scrapper_service - ERROR - DETALHE DO ERRO [RURA11]: No tables found | URL: https://statusinvest.com.br/fundos-imobiliarios/rura11
+2026-11-30 17:24:18,288 - src.services.scrapper_service - INFO - Proventos de RURA11 extraídos com sucesso da rota: https://statusinvest.com.br/fiagros/rura11
+2026-11-30 17:24:19,247 - src.services.scrapper_service - INFO - Proventos de TRXF11 extraídos com sucesso da rota: https://statusinvest.com.br/fundos-imobiliarios/trxf11
+2026-11-30 17:24:20,273 - src.services.scrapper_service - ERROR - DETALHE DO ERRO [VGIA11]: No tables found | URL: https://statusinvest.com.br/fundos-imobiliarios/vgia11
+2026-11-30 17:24:21,318 - src.services.scrapper_service - INFO - Proventos de VGIA11 extraídos com sucesso da rota: https://statusinvest.com.br/fiagros/vgia11
+2026-11-30 17:24:21,350 - src.controllers.proventos_controller - INFO - Iniciando motor de cálculo de proventos a receber...
+2026-11-30 17:24:21,429 - src.models.transacao_model - INFO - Posição de TRXF11 na Data Com (30/11/2026): 84 cotas elegíveis.
+2026-12-02 19:15:32,355 - __main__ - INFO - Iniciando o sistema B3 ERP...
+2026-12-02 19:15:32,361 - src.utils.google_sheets - INFO - Google Sheets autenticado via arquivo local: C:\Users\mauri\Desktop\Learning\b3_erp_project\credenciais_google.json
+2026-12-02 19:15:36,370 - src.utils.google_sheets - INFO - Aba 'Transacoes' aberta com sucesso.
+2026-12-02 19:15:36,373 - src.utils.google_sheets - INFO - Google Sheets autenticado via arquivo local: C:\Users\mauri\Desktop\Learning\b3_erp_project\credenciais_google.json
+2026-12-02 19:15:39,859 - src.utils.google_sheets - INFO - Aba 'Dividendos' aberta com sucesso.
+2026-12-02 19:15:39,860 - src.views.b3_view - INFO - Renderizando a View principal (Streamlit).
+2026-12-02 19:15:40,573 - src.services.cotacao_service - INFO - Service: Buscando cotações online para 9 ativos...
+2026-12-02 19:15:46,991 - src.utils.google_sheets - INFO - Google Sheets autenticado via arquivo local: C:\Users\mauri\Desktop\Learning\b3_erp_project\credenciais_google.json
+2026-12-02 19:15:50,281 - src.utils.google_sheets - INFO - Aba 'Transacoes' aberta com sucesso.
+2026-12-02 19:15:50,281 - src.utils.google_sheets - INFO - Google Sheets autenticado via arquivo local: C:\Users\mauri\Desktop\Learning\b3_erp_project\credenciais_google.json
+2026-12-02 19:15:53,790 - src.utils.google_sheets - INFO - Aba 'Dividendos' aberta com sucesso.
+2026-12-02 19:15:55,274 - src.utils.google_sheets - INFO - Google Sheets autenticado via arquivo local: C:\Users\mauri\Desktop\Learning\b3_erp_project\credenciais_google.json
+2026-12-02 19:15:58,504 - src.utils.google_sheets - INFO - Aba 'Transacoes' aberta com sucesso.
+2026-12-02 19:15:58,505 - src.utils.google_sheets - INFO - Google Sheets autenticado via arquivo local: C:\Users\mauri\Desktop\Learning\b3_erp_project\credenciais_google.json
+2026-12-02 19:16:02,005 - src.utils.google_sheets - INFO - Aba 'Dividendos' aberta com sucesso.
+2026-12-02 19:16:02,006 - src.controllers.proventos_controller - INFO - Iniciando varredura de proventos pendentes de confirmação...
+2026-12-02 19:16:03,026 - src.services.scrapper_service - INFO - Proventos de CPTS11 extraídos com sucesso da rota: https://statusinvest.com.br/fundos-imobiliarios/cpts11
+2026-12-02 19:16:04,192 - src.services.scrapper_service - INFO - Proventos de HGBS11 extraídos com sucesso da rota: https://statusinvest.com.br/fundos-imobiliarios/hgbs11
+2026-12-02 19:16:05,179 - src.services.scrapper_service - INFO - Proventos de HGLG11 extraídos com sucesso da rota: https://statusinvest.com.br/fundos-imobiliarios/hglg11
+2026-12-02 19:16:06,234 - src.services.scrapper_service - ERROR - DETALHE DO ERRO [IVVB11]: No tables found | URL: https://statusinvest.com.br/fundos-imobiliarios/ivvb11
+2026-12-02 19:16:07,119 - src.services.scrapper_service - ERROR - DETALHE DO ERRO [IVVB11]: No tables found | URL: https://statusinvest.com.br/fiagros/ivvb11
+2026-12-02 19:16:07,925 - src.services.scrapper_service - WARNING - Nenhuma tabela de proventos encontrada para IVVB11.
+2026-12-02 19:16:08,924 - src.services.scrapper_service - INFO - Proventos de KNCR11 extraídos com sucesso da rota: https://statusinvest.com.br/fundos-imobiliarios/kncr11
+2026-12-02 19:16:09,953 - src.services.scrapper_service - INFO - Proventos de MXRF11 extraídos com sucesso da rota: https://statusinvest.com.br/fundos-imobiliarios/mxrf11
+2026-12-02 19:16:10,926 - src.services.scrapper_service - ERROR - DETALHE DO ERRO [RURA11]: No tables found | URL: https://statusinvest.com.br/fundos-imobiliarios/rura11
+2026-12-02 19:16:11,809 - src.services.scrapper_service - INFO - Proventos de RURA11 extraídos com sucesso da rota: https://statusinvest.com.br/fiagros/rura11
+2026-12-02 19:16:12,930 - src.services.scrapper_service - INFO - Proventos de TRXF11 extraídos com sucesso da rota: https://statusinvest.com.br/fundos-imobiliarios/trxf11
+2026-12-02 19:16:14,061 - src.services.scrapper_service - ERROR - DETALHE DO ERRO [VGIA11]: No tables found | URL: https://statusinvest.com.br/fundos-imobiliarios/vgia11
+2026-12-02 19:16:14,964 - src.services.scrapper_service - INFO - Proventos de VGIA11 extraídos com sucesso da rota: https://statusinvest.com.br/fiagros/vgia11
+2026-12-02 19:16:15,005 - src.controllers.proventos_controller - INFO - Iniciando motor de cálculo de proventos a receber...
+2026-12-02 19:16:15,064 - src.models.transacao_model - INFO - Posição de HGBS11 na Data Com (30/11/2026): 390 cotas elegíveis.
+2026-12-02 19:16:15,082 - src.models.transacao_model - INFO - Posição de HGLG11 na Data Com (30/11/2026): 48 cotas elegíveis.
+2026-12-02 19:16:15,105 - src.models.transacao_model - INFO - Posição de KNCR11 na Data Com (30/11/2026): 59 cotas elegíveis.
+2026-12-02 19:16:15,123 - src.models.transacao_model - INFO - Posição de MXRF11 na Data Com (30/11/2026): 700 cotas elegíveis.
+2026-12-02 19:16:15,143 - src.models.transacao_model - INFO - Posição de RURA11 na Data Com (30/11/2026): 628 cotas elegíveis.
+2026-12-02 19:16:15,167 - src.models.transacao_model - INFO - Posição de TRXF11 na Data Com (30/11/2026): 84 cotas elegíveis.
+2026-12-02 19:21:40,805 - __main__ - INFO - Iniciando o sistema B3 ERP...
+2026-12-02 19:21:40,807 - src.utils.google_sheets - INFO - Google Sheets autenticado via arquivo local: C:\Users\mauri\Desktop\Learning\b3_erp_project\credenciais_google.json
+2026-12-02 19:21:43,932 - __main__ - INFO - Iniciando o sistema B3 ERP...
+2026-12-02 19:21:43,934 - src.utils.google_sheets - INFO - Google Sheets autenticado via arquivo local: C:\Users\mauri\Desktop\Learning\b3_erp_project\credenciais_google.json
+2026-12-02 19:21:44,709 - src.utils.google_sheets - INFO - Aba 'Transacoes' aberta com sucesso.
+2026-12-02 19:21:44,710 - src.utils.google_sheets - INFO - Google Sheets autenticado via arquivo local: C:\Users\mauri\Desktop\Learning\b3_erp_project\credenciais_google.json
+2026-12-02 19:21:45,820 - __main__ - INFO - Iniciando o sistema B3 ERP...
+2026-12-02 19:21:45,824 - src.utils.google_sheets - INFO - Google Sheets autenticado via arquivo local: C:\Users\mauri\Desktop\Learning\b3_erp_project\credenciais_google.json
+2026-12-02 19:21:46,854 - __main__ - INFO - Iniciando o sistema B3 ERP...
+2026-12-02 19:21:46,855 - src.utils.google_sheets - INFO - Google Sheets autenticado via arquivo local: C:\Users\mauri\Desktop\Learning\b3_erp_project\credenciais_google.json
+2026-12-02 19:21:47,918 - src.utils.google_sheets - INFO - Aba 'Transacoes' aberta com sucesso.
+2026-12-02 19:21:47,919 - src.utils.google_sheets - INFO - Google Sheets autenticado via arquivo local: C:\Users\mauri\Desktop\Learning\b3_erp_project\credenciais_google.json
+2026-12-02 19:21:48,761 - src.utils.google_sheets - INFO - Aba 'Dividendos' aberta com sucesso.
+2026-12-02 19:21:48,763 - src.views.b3_view - INFO - Renderizando a View principal (Streamlit).
+2026-12-02 19:21:49,827 - src.utils.google_sheets - INFO - Aba 'Transacoes' aberta com sucesso.
+2026-12-02 19:21:49,827 - src.utils.google_sheets - INFO - Google Sheets autenticado via arquivo local: C:\Users\mauri\Desktop\Learning\b3_erp_project\credenciais_google.json
+2026-12-02 19:21:50,553 - src.utils.google_sheets - INFO - Aba 'Transacoes' aberta com sucesso.
+2026-12-02 19:21:50,553 - src.utils.google_sheets - INFO - Google Sheets autenticado via arquivo local: C:\Users\mauri\Desktop\Learning\b3_erp_project\credenciais_google.json
+2026-12-02 19:21:51,776 - src.utils.google_sheets - INFO - Aba 'Dividendos' aberta com sucesso.
+2026-12-02 19:21:51,776 - src.views.b3_view - INFO - Renderizando a View principal (Streamlit).
+2026-12-02 19:21:53,448 - src.utils.google_sheets - INFO - Aba 'Dividendos' aberta com sucesso.
+2026-12-02 19:21:53,448 - src.views.b3_view - INFO - Renderizando a View principal (Streamlit).
+2026-12-02 19:21:54,393 - src.utils.google_sheets - INFO - Aba 'Dividendos' aberta com sucesso.
+2026-12-02 19:21:54,394 - src.views.b3_view - INFO - Renderizando a View principal (Streamlit).
+2026-12-02 19:21:54,813 - src.services.cotacao_service - INFO - Service: Buscando cotações online para 9 ativos...
+2026-12-02 19:21:56,937 - src.utils.google_sheets - INFO - Google Sheets autenticado via arquivo local: C:\Users\mauri\Desktop\Learning\b3_erp_project\credenciais_google.json
+2026-12-02 19:22:00,336 - src.utils.google_sheets - INFO - Aba 'Transacoes' aberta com sucesso.
+2026-12-02 19:22:00,337 - src.utils.google_sheets - INFO - Google Sheets autenticado via arquivo local: C:\Users\mauri\Desktop\Learning\b3_erp_project\credenciais_google.json
+2026-12-02 19:22:03,791 - src.utils.google_sheets - INFO - Aba 'Dividendos' aberta com sucesso.
+2026-12-02 19:22:04,173 - src.utils.google_sheets - INFO - Google Sheets autenticado via arquivo local: C:\Users\mauri\Desktop\Learning\b3_erp_project\credenciais_google.json
+2026-12-02 19:22:07,339 - src.utils.google_sheets - INFO - Aba 'Transacoes' aberta com sucesso.
+2026-12-02 19:22:07,339 - src.utils.google_sheets - INFO - Google Sheets autenticado via arquivo local: C:\Users\mauri\Desktop\Learning\b3_erp_project\credenciais_google.json
+2026-12-02 19:22:10,651 - src.utils.google_sheets - INFO - Aba 'Dividendos' aberta com sucesso.
+2026-12-02 19:22:10,653 - src.controllers.proventos_controller - INFO - Iniciando varredura de proventos pendentes de confirmação...
+2026-12-02 19:22:10,872 - src.controllers.proventos_controller - INFO - Iniciando motor de cálculo de proventos a receber...
+2026-12-02 19:22:10,912 - src.models.transacao_model - INFO - Posição de HGBS11 na Data Com (30/11/2026): 390 cotas elegíveis.
+2026-12-02 19:22:10,931 - src.models.transacao_model - INFO - Posição de HGLG11 na Data Com (30/11/2026): 48 cotas elegíveis.
+2026-12-02 19:22:10,959 - src.models.transacao_model - INFO - Posição de KNCR11 na Data Com (30/11/2026): 59 cotas elegíveis.
+2026-12-02 19:22:10,983 - src.models.transacao_model - INFO - Posição de MXRF11 na Data Com (30/11/2026): 700 cotas elegíveis.
+2026-12-02 19:22:11,010 - src.models.transacao_model - INFO - Posição de RURA11 na Data Com (30/11/2026): 628 cotas elegíveis.
+2026-12-02 19:22:11,035 - src.models.transacao_model - INFO - Posição de TRXF11 na Data Com (30/11/2026): 84 cotas elegíveis.
+2026-12-02 19:22:35,075 - __main__ - INFO - Iniciando o sistema B3 ERP...
+2026-12-02 19:22:35,077 - src.utils.google_sheets - INFO - Google Sheets autenticado via arquivo local: C:\Users\mauri\Desktop\Learning\b3_erp_project\credenciais_google.json
+2026-12-02 19:22:38,389 - src.utils.google_sheets - INFO - Aba 'Transacoes' aberta com sucesso.
+2026-12-02 19:22:38,390 - src.utils.google_sheets - INFO - Google Sheets autenticado via arquivo local: C:\Users\mauri\Desktop\Learning\b3_erp_project\credenciais_google.json
+2026-12-02 19:22:40,467 - __main__ - INFO - Iniciando o sistema B3 ERP...
+2026-12-02 19:22:40,468 - src.utils.google_sheets - INFO - Google Sheets autenticado via arquivo local: C:\Users\mauri\Desktop\Learning\b3_erp_project\credenciais_google.json
+2026-12-02 19:22:41,331 - __main__ - INFO - Iniciando o sistema B3 ERP...
+2026-12-02 19:22:41,333 - src.utils.google_sheets - INFO - Google Sheets autenticado via arquivo local: C:\Users\mauri\Desktop\Learning\b3_erp_project\credenciais_google.json
+2026-12-02 19:22:42,084 - src.utils.google_sheets - INFO - Aba 'Dividendos' aberta com sucesso.
+2026-12-02 19:22:42,085 - src.views.b3_view - INFO - Renderizando a View principal (Streamlit).
+2026-12-02 19:22:44,105 - src.utils.google_sheets - INFO - Aba 'Transacoes' aberta com sucesso.
+2026-12-02 19:22:44,105 - src.utils.google_sheets - INFO - Google Sheets autenticado via arquivo local: C:\Users\mauri\Desktop\Learning\b3_erp_project\credenciais_google.json
+2026-12-02 19:22:44,872 - src.utils.google_sheets - INFO - Aba 'Transacoes' aberta com sucesso.
+2026-12-02 19:22:44,873 - src.utils.google_sheets - INFO - Google Sheets autenticado via arquivo local: C:\Users\mauri\Desktop\Learning\b3_erp_project\credenciais_google.json
+2026-12-02 19:22:48,372 - src.utils.google_sheets - INFO - Aba 'Dividendos' aberta com sucesso.
+2026-12-02 19:22:48,373 - src.views.b3_view - INFO - Renderizando a View principal (Streamlit).
+2026-12-02 19:22:48,603 - src.utils.google_sheets - INFO - Aba 'Dividendos' aberta com sucesso.
+2026-12-02 19:22:48,603 - src.views.b3_view - INFO - Renderizando a View principal (Streamlit).
+2026-12-02 19:22:48,626 - src.services.cotacao_service - INFO - Service: Buscando cotações online para 9 ativos...
+2026-12-02 19:22:50,536 - src.utils.google_sheets - INFO - Google Sheets autenticado via arquivo local: C:\Users\mauri\Desktop\Learning\b3_erp_project\credenciais_google.json
+2026-12-02 19:22:54,032 - src.utils.google_sheets - INFO - Aba 'Transacoes' aberta com sucesso.
+2026-12-02 19:22:54,032 - src.utils.google_sheets - INFO - Google Sheets autenticado via arquivo local: C:\Users\mauri\Desktop\Learning\b3_erp_project\credenciais_google.json
+2026-12-02 19:22:57,414 - src.utils.google_sheets - INFO - Aba 'Dividendos' aberta com sucesso.
+2026-12-02 19:22:57,714 - src.utils.google_sheets - INFO - Google Sheets autenticado via arquivo local: C:\Users\mauri\Desktop\Learning\b3_erp_project\credenciais_google.json
+2026-12-02 19:23:00,971 - src.utils.google_sheets - INFO - Aba 'Transacoes' aberta com sucesso.
+2026-12-02 19:23:00,974 - src.utils.google_sheets - INFO - Google Sheets autenticado via arquivo local: C:\Users\mauri\Desktop\Learning\b3_erp_project\credenciais_google.json
+2026-12-02 19:23:04,188 - src.utils.google_sheets - INFO - Aba 'Dividendos' aberta com sucesso.
+2026-12-02 19:23:04,190 - src.controllers.proventos_controller - INFO - Iniciando varredura de proventos pendentes de confirmação...
+2026-12-02 19:23:04,382 - src.controllers.proventos_controller - INFO - Iniciando motor de cálculo de proventos a receber...
+2026-12-02 19:23:04,416 - src.models.transacao_model - INFO - Posição de HGBS11 na Data Com (30/11/2026): 390 cotas elegíveis.
+2026-12-02 19:23:04,430 - src.models.transacao_model - INFO - Posição de HGLG11 na Data Com (30/11/2026): 48 cotas elegíveis.
+2026-12-02 19:23:04,451 - src.models.transacao_model - INFO - Posição de KNCR11 na Data Com (30/11/2026): 59 cotas elegíveis.
+2026-12-02 19:23:04,466 - src.models.transacao_model - INFO - Posição de MXRF11 na Data Com (30/11/2026): 700 cotas elegíveis.
+2026-12-02 19:23:04,481 - src.models.transacao_model - INFO - Posição de RURA11 na Data Com (30/11/2026): 628 cotas elegíveis.
+2026-12-02 19:23:04,496 - src.models.transacao_model - INFO - Posição de TRXF11 na Data Com (30/11/2026): 84 cotas elegíveis.
+2026-12-02 19:24:09,508 - __main__ - INFO - Iniciando o sistema B3 ERP...
+2026-12-02 19:24:09,511 - src.utils.google_sheets - INFO - Google Sheets autenticado via arquivo local: C:\Users\mauri\Desktop\Learning\b3_erp_project\credenciais_google.json
+2026-12-02 19:24:13,395 - src.utils.google_sheets - INFO - Aba 'Transacoes' aberta com sucesso.
+2026-12-02 19:24:13,395 - src.utils.google_sheets - INFO - Google Sheets autenticado via arquivo local: C:\Users\mauri\Desktop\Learning\b3_erp_project\credenciais_google.json
+2026-12-02 19:24:16,830 - src.utils.google_sheets - INFO - Aba 'Dividendos' aberta com sucesso.
+2026-12-02 19:24:16,830 - src.views.b3_view - INFO - Renderizando a View principal (Streamlit).
+2026-12-02 19:24:16,875 - src.services.cotacao_service - INFO - Service: Buscando cotações online para 9 ativos...
+2026-12-02 19:24:18,981 - src.utils.google_sheets - INFO - Google Sheets autenticado via arquivo local: C:\Users\mauri\Desktop\Learning\b3_erp_project\credenciais_google.json
+2026-12-02 19:24:22,473 - src.utils.google_sheets - INFO - Aba 'Transacoes' aberta com sucesso.
+2026-12-02 19:24:22,474 - src.utils.google_sheets - INFO - Google Sheets autenticado via arquivo local: C:\Users\mauri\Desktop\Learning\b3_erp_project\credenciais_google.json
+2026-12-02 19:24:25,783 - src.utils.google_sheets - INFO - Aba 'Dividendos' aberta com sucesso.
+2026-12-02 19:24:26,106 - src.utils.google_sheets - INFO - Google Sheets autenticado via arquivo local: C:\Users\mauri\Desktop\Learning\b3_erp_project\credenciais_google.json
+2026-12-02 19:24:29,485 - src.utils.google_sheets - INFO - Aba 'Transacoes' aberta com sucesso.
+2026-12-02 19:24:29,487 - src.utils.google_sheets - INFO - Google Sheets autenticado via arquivo local: C:\Users\mauri\Desktop\Learning\b3_erp_project\credenciais_google.json
+2026-12-02 19:24:33,106 - src.utils.google_sheets - INFO - Aba 'Dividendos' aberta com sucesso.
+2026-12-02 19:24:33,108 - src.controllers.proventos_controller - INFO - Iniciando varredura de proventos pendentes de confirmação...
+2026-12-02 19:24:33,309 - src.controllers.proventos_controller - INFO - Iniciando motor de cálculo de proventos a receber...
+2026-12-02 19:24:33,350 - src.models.transacao_model - INFO - Posição de HGBS11 na Data Com (30/11/2026): 390 cotas elegíveis.
+2026-12-02 19:24:33,365 - src.models.transacao_model - INFO - Posição de HGLG11 na Data Com (30/11/2026): 48 cotas elegíveis.
+2026-12-02 19:24:33,385 - src.models.transacao_model - INFO - Posição de KNCR11 na Data Com (30/11/2026): 59 cotas elegíveis.
+2026-12-02 19:24:33,408 - src.models.transacao_model - INFO - Posição de MXRF11 na Data Com (30/11/2026): 700 cotas elegíveis.
+2026-12-02 19:24:33,429 - src.models.transacao_model - INFO - Posição de RURA11 na Data Com (30/11/2026): 628 cotas elegíveis.
+2026-12-02 19:24:33,452 - src.models.transacao_model - INFO - Posição de TRXF11 na Data Com (30/11/2026): 84 cotas elegíveis.
